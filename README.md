@@ -14,14 +14,7 @@ NEW 4
 new 
 iac scan again
 iac scan 2 3 test 
-test
-test new 3
-test new 2
-test 5 2 6
-test 12145
-test 1234
-test 1234
-test new 123
+invalid
 new test story 3
 story 2
 story without space 2 
