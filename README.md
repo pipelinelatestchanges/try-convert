@@ -13,7 +13,7 @@ https://docs.veracode.com/r/GitHub_Workflow_Integration_for_Repo_Scanning
 NEW 4
 new 
 iac scan again
-iac scan 2 3 test 
+iac scan 2 3 test  
 invalid nvh
 new test story 3
 story 2
