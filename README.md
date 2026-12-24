@@ -12,7 +12,7 @@ https://docs.veracode.com/r/GitHub_Workflow_Integration_for_Repo_Scanning
 .NET 6
 NEW 4h b
 new 
-iac scan again
+iac scan again new
 iac scan 2 3 test  
 invalid nvh
 new test story 3
