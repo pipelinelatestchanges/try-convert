@@ -17,7 +17,4 @@ iac scan 2 3 test
 invalid nvh
 new test story 3
 story 2
-story without space 2 
-story with space newone n
-for sca scan
-iac scan 45656gh
+story without f
