@@ -14,7 +14,4 @@ NEW 4h b
 new 
 iac scan again new
 iac scan 2 3 test  
-invalid nvh
-new test story 3
-story 2
-story without f
+invalid scan
